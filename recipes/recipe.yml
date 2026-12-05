@@ -64,6 +64,7 @@ modules:
 
   - type: script
     scripts:
+      - 10-pq-kex.sh
       - install-stream-pilot.sh
 
   - type: default-flatpaks
